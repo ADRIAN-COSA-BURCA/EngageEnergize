@@ -1904,23 +1904,6 @@ textarea.form-control {
   margin: 0;
 }
 
-.footer-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  list-style: none;
-}
-
-.footer-nav a {
-  color: rgba(248, 250, 252, 0.75);
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
-.footer-nav a:hover {
-  color: #38bdf8;
-}
-
 .social-links {
   display: flex;
   align-items: center;
