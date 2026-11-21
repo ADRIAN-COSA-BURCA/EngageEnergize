@@ -2,97 +2,256 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engage &amp; Energize | About</title>
+  <meta name="description"
+    content="Learn about Engage &amp; Energize — our mission to inspire personal growth through hobbies that blend physical activity and intellectual stimulation.">
+  <meta name="keywords"
+    content="about Engage &amp; Energize, mission, physical activity, mental wellness, personal development, hobby inspiration">
+  <meta name="author" content="Engage &amp; Energize Team">
+  <meta name="theme-color" content="#0f172a">
 
-    <title>Engage & Energize | About</title>
-    <meta name="description"
-        content="Learn about Engage & Energize — our mission to inspire personal growth through hobbies that blend physical activity and intellectual stimulation.">
-    <meta name="keywords"
-        content="about Engage & Energize, mission, physical activity, mental wellness, personal development, hobby inspiration">
-    <meta name="author" content="Engage & Energize Team">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Engage &amp; Energize | About">
+  <meta property="og:description"
+    content="Discover the vision behind Engage &amp; Energize — connecting people with meaningful hobbies that move the body and mind.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.engageandenergize.com/about.html">
+  <meta property="og:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
-    <meta property="og:title" content="Engage & Energize | About">
-    <meta property="og:description"
-        content="Discover the vision behind Engage & Energize — connecting people with meaningful hobbies that move the body and mind.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.engageandenergize.com/about.html">
-    <meta property="og:image" content="https://www.engageandenergize.com/photos/preview.jpg">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engage &amp; Energize | About Us">
+  <meta name="twitter:description"
+    content="Our mission is to inspire growth through hobbies that energize your body and mind.">
+  <meta name="twitter:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Engage & Energize | About Us">
-    <meta name="twitter:description"
-        content="Our mission is to inspire growth through hobbies that energize your body and mind.">
-    <meta name="twitter:image" content="https://www.engageandenergize.com/photos/preview.jpg">
-
-    <link rel="canonical" href="https://www.engageandenergize.com/about.html">
-    <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://www.engageandenergize.com/about.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=2.0.0">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2.0.0">
+  <script src="assets/js/main.js?v=2.0.0" defer></script>
 </head>
 
-
 <body>
-    <header>
-        <h1>Engage & Energize</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="activities.html">Activities</a>
-            <a href="packages.html">Packages</a>
-            <a href="resources.html">Resources</a>
-            <a href="contact.html">Contact</a>
-            <a href="about.html" class="active">About</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Header with Hamburger Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Engage &amp; Energize Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+          </svg>
+        </span>
+        <span>Engage &amp; Energize</span>
+      </a>
+
+      <div class="header-actions">
+        <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="activities.html" class="nav-link">Activities</a></li>
+            <li><a href="packages.html" class="nav-link">Packages</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+          </ul>
         </nav>
-    </header>
 
-    <main class="about-section">
-        <section class="container">
-            <h2>Welcome to Engage & Energize</h2>
-            <p>
-                <strong>Engage & Energize</strong> was created to encourage visitors to explore hobbies that bring
-                together physical activity and intellectual stimulation. Built around the theme of movement and mindful
-                living, our platform invites you to move, think, and grow through balanced, rewarding experiences.
-            </p>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
 
-            <p>
-                Our mission is to help you discover hobbies that energize the body while engaging the mind — from
-                fitness routines to thoughtful, creative pursuits. Whether you are building strength, sharpening focus,
-                or seeking meaningful leisure, we are here to guide and inspire you.
-            </p>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-            <h3>Why Choose Engage & Energize?</h3>
-            <ul>
-                <li><strong>Physically Grounded, Mentally Uplifting:</strong> Every hobby we promote is rooted in
-                    physical movement, designed to boost wellbeing and cognitive clarity.</li>
-                <li><strong>Curated for Your Lifestyle:</strong> Whether you are a city-based fitness enthusiast or a
-                    rural explorer, our activity paths suit various settings — solo or social, indoors or outdoors.</li>
-                <li><strong>More Than a Hobby:</strong> We offer more than recommendations — we foster connection. Meet
-                    others, share progress, and grow together online or in person.</li>
-                <li><strong>Sustainable Balance:</strong> Our approach blends movement, creativity, and reflection into
-                    hobbies that evolve with you over time.</li>
-            </ul>
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Welcome to Engage &amp; Energize</h1>
+        <p>Inspiring personal growth through balanced hobbies that unite physical movement and intellectual stimulation.</p>
+      </div>
+    </section>
 
-            <h3>Our Audience</h3>
-            <p>
-                Whether you're an <em>Active Achiever</em> seeking stimulating challenges or a <em>Balanced
-                    Explorer</em> drawn to slower-paced, mindful activities, <strong>Engage & Energize</strong> is built
-                with your needs in mind. We support your journey toward a healthier, more inspired lifestyle.
-            </p>
-        </section>
-    </main>
-
-
-    <footer>
-        <div class="social-media">
-            <p>Connect with us:</p>
-            <div class="social-links">
-                <a href="https://www.facebook.com" target="_blank">Facebook</a> |
-                <a href="https://www.twitter.com" target="_blank">Twitter</a> |
-                <a href="https://www.instagram.com" target="_blank">Instagram</a> |
-                <a href="https://www.youtube.com" target="_blank">Youtube</a>
-            </div>
+    <!-- Story & Mission Section -->
+    <section class="about-story-section">
+      <div class="container about-story-grid">
+        <div class="about-story-content">
+          <span class="section-eyebrow">Our Mission</span>
+          <h2>Where Movement Meets Mindful Living</h2>
+          <p>
+            <strong>Engage &amp; Energize</strong> was created to encourage visitors to explore hobbies that bring
+            together physical activity and intellectual stimulation. Built around the theme of movement and mindful
+            living, our platform invites you to move, think, and grow through balanced, rewarding experiences.
+          </p>
+          <p>
+            Our mission is to help you discover hobbies that energize the body while engaging the mind — from
+            fitness routines to thoughtful, creative pursuits. Whether you are building strength, sharpening focus,
+            or seeking meaningful leisure, we are here to guide and inspire you.
+          </p>
+          <a href="activities.html" class="btn-primary">Explore Activity Zones <span aria-hidden="true">→</span></a>
         </div>
-        <p>&copy; 2025 Engage & Energize. All rights reserved.</p>
-    </footer>
 
+        <div class="about-stats-grid" aria-label="Platform Highlights">
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Holistic Activity Zones</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Curated Hobby Packages</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">9+</span>
+            <span class="stat-label">Mind-Body Disciplines</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Beginner Accessible</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Pillars Section -->
+    <section class="pillars-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Core Values</span>
+          <h2>Why Choose Engage &amp; Energize?</h2>
+          <p>Four foundational pillars designed to make personal growth enjoyable, social, and sustainable.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </span>
+            <h3>Physically Grounded, Mentally Uplifting</h3>
+            <p>Every hobby we promote is rooted in physical movement, designed to boost wellbeing and cognitive clarity.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </span>
+            <h3>Curated for Your Lifestyle</h3>
+            <p>Whether you are a city-based fitness enthusiast or a rural explorer, our activity paths suit various settings — solo or social, indoors or outdoors.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <h3>More Than a Hobby</h3>
+            <p>We offer more than recommendations — we foster connection. Meet others, share progress, and grow together online or in person.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </span>
+            <h3>Sustainable Balance</h3>
+            <p>Our approach blends movement, creativity, and reflection into hobbies that evolve with you over time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Audience Personas Section -->
+    <section class="personas-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Built For You</span>
+          <h2>Our Audience</h2>
+          <p>Whether you thrive on dynamic challenges or prefer unhurried, reflective rhythms, we support your journey toward a healthier, more inspired lifestyle.</p>
+        </div>
+
+        <div class="personas-grid">
+          <article class="persona-card">
+            <span class="section-eyebrow">Path 01</span>
+            <h3>The Active Achiever</h3>
+            <p>
+              Seeking stimulating physical and cognitive challenges? Explore high-engagement paths like <strong>Code &amp; Climb</strong>, <strong>Puzzle Treks</strong>, and <strong>Rhythm &amp; Flow</strong> that test agility, logic, and endurance simultaneously.
+            </p>
+            <a href="packages.html" class="card-link">Explore Active Packages <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="persona-card">
+            <span class="section-eyebrow">Path 02</span>
+            <h3>The Balanced Explorer</h3>
+            <p>
+              Drawn to slower-paced, mindful activities that restore inner calm? Discover <strong>Mindful Trails</strong>, <strong>Creative Motion</strong>, and <strong>Row &amp; Reflect</strong>—blending gentle movement, nature, and journaling.
+            </p>
+            <a href="packages.html" class="card-link">Explore Mindful Packages <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Compact, Redesigned Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Engage &amp; Energize</strong>
+        <p class="footer-copy">&copy; 2025 Engage &amp; Energize. All rights reserved.</p>
+      </div>
+
+      <ul class="footer-nav" aria-label="Footer Quick Links">
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="social-links" aria-label="Social Media Links">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02l5.75-3.27-5.75-3.27v6.54z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>

@@ -4,174 +4,482 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Engage & Energize | Activities</title>
+  <title>Engage &amp; Energize | Activities</title>
   <meta name="description"
     content="Explore engaging activities that combine movement and mental stimulation. Find the perfect hobby for personal growth and balance.">
   <meta name="keywords"
-    content="activities, physical hobbies, mental hobbies, hobby ideas, fitness, creativity, Engage & Energize">
-  <meta name="author" content="Engage & Energize Team">
+    content="activities, physical hobbies, mental hobbies, hobby ideas, fitness, creativity, Engage &amp; Energize">
+  <meta name="author" content="Engage &amp; Energize Team">
+  <meta name="theme-color" content="#0f172a">
 
-  <meta property="og:title" content="Engage & Energize | Activities">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Engage &amp; Energize | Activities">
   <meta property="og:description"
     content="Discover a curated selection of hobbies that promote physical activity and stimulate your mind.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.engageandenergize.com/activities.html">
-  <meta property="og:image" content="https://www.engageandenergize.com/photos/preview.jpg">
+  <meta property="og:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Engage & Energize | Activities">
+  <meta name="twitter:title" content="Engage &amp; Energize | Activities">
   <meta name="twitter:description"
     content="Find your next favorite hobby — one that moves your body and inspires your mind.">
-  <meta name="twitter:image" content="https://www.engageandenergize.com/photos/preview.jpg">
+  <meta name="twitter:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
   <link rel="canonical" href="https://www.engageandenergize.com/activities.html">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=2.0.0">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2.0.0">
+  <script src="assets/js/main.js?v=2.0.0" defer></script>
 </head>
 
-
-
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Sticky Header -->
-  <header>
-    <h1>Engage & Energize</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="activities.html" class="active">Activities</a>
-      <a href="packages.html">Packages</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
-      <a href="about.html">About</a>
-    </nav>
-  </header>
+  <!-- Sticky Header with Hamburger Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Engage &amp; Energize Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+          </svg>
+        </span>
+        <span>Engage &amp; Energize</span>
+      </a>
 
-  <!-- Page Title & Introduction -->
-  <section class="page-intro">
-    <h2>Discover Your Interests</h2>
-    <p>Explore three unique activity zones designed to support your physical, mental, and holistic well-being.</p>
-  </section>
+      <div class="header-actions">
+        <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="activities.html" class="nav-link active" aria-current="page">Activities</a></li>
+            <li><a href="packages.html" class="nav-link">Packages</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
 
-  <!-- Section 1: Physical Boost -->
-  <section id="move-your-body" class="activity-zone">
-    <h3>Physical Boost</h3>
-    <p>Looking to get your body moving? These activities energize your day and improve your fitness with fun,
-      beginner-friendly movement routines.</p>
-    <div class="activity-grid">
-      <figure>
-        <img src="photos/activities/yoga.jpg" alt="Yoga">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/dancing.jpg" alt="Dance">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/hiking.jpg" alt="Hiking">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-    </div>
-    <details>
-      <summary>Learn More</summary>
-      <ul>
-        <li><strong>Yoga:</strong> Start your day with simple poses like Cat-Cow or Downward Dog. Our quick-start guide
-          helps build flexibility, balance, and calm in just 10 minutes.</li>
-        <li><strong>Dance:</strong> Learn basic steps from salsa and hip hop in short home-friendly tutorials. Great for
-          cardio and mood-boosting fun — no partner needed!</li>
-        <li><strong>Hiking:</strong> Discover beginner trails in your area, what to pack for safety, and how to choose
-          the right footwear. Build stamina while enjoying nature.</li>
-        <li><a href="https://www.youtube.com/watch?v=C2RAjUEAoLI" target="_blank">Watch: 10-minute morning yoga for
-            beginners</a></li>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
 
-      </ul>
-    </details>
-  </section>
-
-
-  <!-- Section 2: Mental Recharge -->
-  <section id="challenge-your-mind" class="activity-zone">
-    <h3>Mental Recharge</h3>
-    <p>Calm your mind and boost your focus through hobbies that challenge your intellect.</p>
-    <div class="activity-grid">
-      <figure>
-        <img src="photos/activities/puzzles.jpg" alt="Puzzles">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/prompts.jpg" alt="Writing Prompts">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/brain.jpg" alt="Brain Games">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-    </div>
-    <details>
-      <summary>Learn More</summary>
-      <ul>
-        <li><strong>Writing Prompts:</strong> Engage your creativity with themed daily prompts — from journal
-          reflections to short story ideas that sharpen expression and reduce stress.</li>
-        <li><strong>Puzzles:</strong> Choose from printable logic puzzles, Sudoku, and crosswords to challenge your
-          brain. Excellent for building focus and mental endurance.</li>
-        <li><strong>Brain Games:</strong> Use interactive apps and memory games to enhance cognitive function. Our list
-          of free tools makes it easy to get started anytime.</li>
-        <li><a href="https://apps.microsoft.com/search?query=brain+&hl=en-US&gl=US&department=Apps"
-            target="_blank">Download and explore top brain apps</a></li>
-      </ul>
-    </details>
-  </section>
-
-
-  <!-- Section 3: Mind-Body Balance -->
-  <section id="hobbies-that-do-both" class="activity-zone">
-    <h3>Mind-Body Balance</h3>
-    <p>Combine light movement and mental calm through activities that connect body and mind.</p>
-    <div class="activity-grid">
-      <figure>
-        <img src="photos/activities/gardening.jpg" alt="Gardening">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/tai-chi.jpg" alt="Tai Chi">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-      <figure>
-        <img src="photos/activities/climbing.jpg" alt="Climbing">
-        <figcaption>Stock-free photo</figcaption>
-      </figure>
-    </div>
-    <details>
-      <summary>Learn More</summary>
-      <ul>
-        <li><strong>Gardening:</strong> Learn how planting herbs or flowers can reduce stress and enhance mindfulness.
-          Start with container gardening on a windowsill or balcony.</li>
-        <li><strong>Tai Chi:</strong> Practice beginner forms to improve balance, breathing, and body awareness. Short
-          daily routines can enhance both physical and emotional stability.</li>
-        <li><strong>Climbing:</strong> Try indoor bouldering or guided nature climbs to build strength and focus.
-          Includes tips for gear, safety, and mental resilience.</li>
-      </ul>
-      <ul>
-        <li><a href="https://www.youtube.com/watch?v=bcpelNJTDbY&list=PLOVqXurkiiguTMQ3CChjHEwR0EVDrqZy1" target="_blank">Watch guided Tai Chi</a></li>
-        <li><a href="https://www.youtube.com/watch?v=BO8yuSTc3fo" target="_blank">Watch beginner gardening sessions</a></li>
-      </ul>
-    </details>    
-  </section>
-
-
-  <!-- Footer -->
-  <footer>
-    <div class="social-media">
-      <p>Connect with us:</p>
-      <div class="social-links">
-        <a href="https://www.facebook.com" target="_blank">Facebook</a> |
-        <a href="https://www.twitter.com" target="_blank">Twitter</a> |
-        <a href="https://www.instagram.com" target="_blank">Instagram</a> |
-        <a href="https://www.youtube.com" target="_blank">Youtube</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
       </div>
     </div>
-    <p>&copy; 2025 Engage & Energize. All rights reserved.</p>
-  </footer>
+  </header>
 
+  <main id="main-content">
+    <!-- Page Title & Introduction -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Discover Your Interests</h1>
+        <p>Explore three unique activity zones designed to support your physical, mental, and holistic well-being. Click "Learn More" on any card to reveal beginner guides, tips, and curated sessions.</p>
+      </div>
+    </section>
+
+    <div class="container activity-zones-wrapper">
+
+      <!-- ====================================================================
+           SECTION 1: Physical Boost
+           ==================================================================== -->
+      <section id="move-your-body" class="activity-zone-block" aria-labelledby="zone-physical-title">
+        <div class="zone-header">
+          <div class="zone-title-group">
+            <h2 id="zone-physical-title">Physical Boost</h2>
+            <p>Looking to get your body moving? These activities energize your day and improve your fitness with fun, beginner-friendly movement routines.</p>
+          </div>
+          <span class="zone-badge">Zone 01 &bull; Movement</span>
+        </div>
+
+        <div class="activity-cards-grid">
+          <!-- Card 1: Yoga -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/yoga.jpg" alt="Practicing morning yoga stretches on a mat" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">10 Min Routine</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Yoga</h3>
+              <p class="activity-summary">Build flexibility, balance, and morning calm with gentle foundational flows.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-yoga">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-yoga" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Start your day with simple poses like Cat-Cow or Downward Dog. Our quick-start guide helps build flexibility, balance, and calm in just 10 minutes.</p>
+                  <ul class="reveal-list">
+                    <li>Zero equipment needed beyond a comfortable mat</li>
+                    <li>Improves posture and spinal mobility</li>
+                  </ul>
+                  <a href="https://www.youtube.com/watch?v=C2RAjUEAoLI" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Watch: 10-minute morning yoga for beginners →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Dance -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/dancing.jpg" alt="People enjoying an upbeat dance session" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Cardio &amp; Rhythm</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Dance</h3>
+              <p class="activity-summary">High-energy, mood-boosting rhythm workouts you can practice right at home.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-dance">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-dance" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Learn basic steps from salsa and hip hop in short home-friendly tutorials. Great for cardio and mood-boosting fun — no partner needed!</p>
+                  <ul class="reveal-list">
+                    <li>Boosts cardiovascular stamina &amp; coordination</li>
+                    <li>Solo-friendly step-by-step rhythm breakdowns</li>
+                  </ul>
+                  <a href="packages.html#rhythm-flow" class="reveal-action-link">
+                    Explore our Rhythm &amp; Flow Package →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Hiking -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/hiking.jpg" alt="Hikers walking along a scenic mountain trail" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Outdoor Stamina</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Hiking</h3>
+              <p class="activity-summary">Step onto scenic trails to build endurance while reconnecting with nature.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-hiking">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-hiking" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Discover beginner trails in your area, what to pack for safety, and how to choose the right footwear. Build stamina while enjoying nature.</p>
+                  <ul class="reveal-list">
+                    <li>Day-pack checklist &amp; trail footwear guide</li>
+                    <li>Pairs seamlessly with outdoor mindfulness</li>
+                  </ul>
+                  <a href="packages.html#mindful-trails" class="reveal-action-link">
+                    Explore Mindful Trails Package →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 2: Mental Recharge
+           ==================================================================== -->
+      <section id="challenge-your-mind" class="activity-zone-block" aria-labelledby="zone-mental-title">
+        <div class="zone-header">
+          <div class="zone-title-group">
+            <h2 id="zone-mental-title">Mental Recharge</h2>
+            <p>Calm your mind and boost your focus through hobbies that challenge your intellect.</p>
+          </div>
+          <span class="zone-badge teal">Zone 02 &bull; Cognitive Focus</span>
+        </div>
+
+        <div class="activity-cards-grid">
+          <!-- Card 1: Puzzles -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/puzzles.jpg" alt="Close-up of jigsaw and logic puzzle pieces" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Logic &amp; Focus</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Puzzles</h3>
+              <p class="activity-summary">Strengthen pattern recognition, patience, and deep concentration.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-puzzles">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-puzzles" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Choose from printable logic puzzles, Sudoku, and crosswords to challenge your brain. Excellent for building focus and mental endurance.</p>
+                  <ul class="reveal-list">
+                    <li>Printable logic grids &amp; Sudoku sheets</li>
+                    <li>Great screen-free evening wind-down habit</li>
+                  </ul>
+                  <a href="assets/pdf/brain.pdf" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Download Weekly Brain Challenge (PDF) →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Writing Prompts -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/prompts.jpg" alt="Writing creative prompts in a notebook with a pen" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Creative Clarity</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Writing Prompts</h3>
+              <p class="activity-summary">Unlock expressive storytelling and mindful reflection in 10 minutes a day.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-prompts">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-prompts" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Engage your creativity with themed daily prompts — from journal reflections to short story ideas that sharpen expression and reduce stress.</p>
+                  <ul class="reveal-list">
+                    <li>Structured daily reflection &amp; story starters</li>
+                    <li>Reduces mental clutter and enhances clarity</li>
+                  </ul>
+                  <a href="assets/pdf/prompts.pdf" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Download Journaling Prompts Guide (PDF) →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Brain Games -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/brain.jpg" alt="Conceptual illustration of cognitive brain training games" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Memory &amp; Agility</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Brain Games</h3>
+              <p class="activity-summary">Interactive memory and problem-solving exercises for daily mental agility.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-brain">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-brain" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Use interactive apps and memory games to enhance cognitive function. Our list of free tools makes it easy to get started anytime.</p>
+                  <ul class="reveal-list">
+                    <li>Trains working memory and processing speed</li>
+                    <li>Curated list of free cross-platform brain apps</li>
+                  </ul>
+                  <a href="https://apps.microsoft.com/search?query=brain+&amp;hl=en-US&amp;gl=US&amp;department=Apps" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Download and explore top brain apps →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 3: Mind-Body Balance
+           ==================================================================== -->
+      <section id="hobbies-that-do-both" class="activity-zone-block" aria-labelledby="zone-balance-title">
+        <div class="zone-header">
+          <div class="zone-title-group">
+            <h2 id="zone-balance-title">Mind-Body Balance</h2>
+            <p>Combine light movement and mental calm through activities that connect body and mind.</p>
+          </div>
+          <span class="zone-badge purple">Zone 03 &bull; Holistic Synergy</span>
+        </div>
+
+        <div class="activity-cards-grid">
+          <!-- Card 1: Gardening -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/gardening.jpg" alt="Hands planting fresh green herbs in garden soil" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Nature &amp; Calm</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Gardening</h3>
+              <p class="activity-summary">Cultivate herbs, flowers, and mindfulness indoors or on your balcony.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-gardening">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-gardening" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Learn how planting herbs or flowers can reduce stress and enhance mindfulness. Start with container gardening on a windowsill or balcony.</p>
+                  <ul class="reveal-list">
+                    <li>Apartment-friendly windowsill &amp; balcony setups</li>
+                    <li>Combines tactile physical care with patience</li>
+                  </ul>
+                  <a href="https://www.youtube.com/watch?v=BO8yuSTc3fo" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Watch beginner gardening sessions →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Tai Chi -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/tai-chi.jpg" alt="Practicing slow, balanced Tai Chi movements outdoors" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Flow &amp; Breath</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Tai Chi</h3>
+              <p class="activity-summary">Gentle, flowing martial art forms that harmonize breathing and stability.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-taichi">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-taichi" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Practice beginner forms to improve balance, breathing, and body awareness. Short daily routines can enhance both physical and emotional stability.</p>
+                  <ul class="reveal-list">
+                    <li>Low-impact joint mobility &amp; deep breathwork</li>
+                    <li>Ideal for stress relief and postural grounding</li>
+                  </ul>
+                  <a href="https://www.youtube.com/watch?v=bcpelNJTDbY&amp;list=PLOVqXurkiiguTMQ3CChjHEwR0EVDrqZy1" target="_blank" rel="noopener noreferrer" class="reveal-action-link">
+                    Watch guided Tai Chi playlist →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Climbing -->
+          <article class="activity-reveal-card">
+            <div class="activity-card-media">
+              <picture>
+                <img src="assets/images/activities/climbing.jpg" alt="Climber solving a route on a climbing wall" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="activity-tag">Strength &amp; Strategy</span>
+            </div>
+            <div class="activity-card-body">
+              <h3>Climbing</h3>
+              <p class="activity-summary">Solve vertical physical puzzles with indoor bouldering or guided nature climbs.</p>
+
+              <button type="button" class="reveal-trigger" aria-expanded="false" aria-controls="reveal-climbing">
+                <span class="reveal-btn-text">Learn More</span>
+                <svg class="reveal-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div id="reveal-climbing" class="reveal-panel" aria-hidden="true">
+                <div class="reveal-panel-inner">
+                  <p>Try indoor bouldering or guided nature climbs to build strength and focus. Includes tips for gear, safety, and mental resilience.</p>
+                  <ul class="reveal-list">
+                    <li>Every route is a 3D problem-solving challenge</li>
+                    <li>Builds core strength, grip, and calm under pressure</li>
+                  </ul>
+                  <a href="packages.html#code-climb" class="reveal-action-link">
+                    Explore our Code &amp; Climb Package →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Compact, Redesigned Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Engage &amp; Energize</strong>
+        <p class="footer-copy">&copy; 2025 Engage &amp; Energize. All rights reserved.</p>
+      </div>
+
+      <ul class="footer-nav" aria-label="Footer Quick Links">
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="social-links" aria-label="Social Media Links">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02l5.75-3.27-5.75-3.27v6.54z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>

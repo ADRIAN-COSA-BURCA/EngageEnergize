@@ -2,145 +2,383 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engage &amp; Energize | Resources</title>
+  <meta name="description"
+    content="Access helpful guides, tools, and inspiration to support your journey through engaging and energizing hobbies.">
+  <meta name="keywords"
+    content="hobby resources, activity guides, wellness tools, mental and physical growth, Engage &amp; Energize">
+  <meta name="author" content="Engage &amp; Energize Team">
+  <meta name="theme-color" content="#0f172a">
 
-    <title>Engage & Energize | Resources</title>
-    <meta name="description"
-        content="Access helpful guides, tools, and inspiration to support your journey through engaging and energizing hobbies.">
-    <meta name="keywords"
-        content="hobby resources, activity guides, wellness tools, mental and physical growth, Engage & Energize">
-    <meta name="author" content="Engage & Energize Team">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Engage &amp; Energize | Resources">
+  <meta property="og:description"
+    content="Find expert tips, activity ideas, and tools that enhance your experience of dynamic, mind-body hobbies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.engageandenergize.com/resources.html">
+  <meta property="og:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
-    <meta property="og:title" content="Engage & Energize | Resources">
-    <meta property="og:description"
-        content="Find expert tips, activity ideas, and tools that enhance your experience of dynamic, mind-body hobbies.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.engageandenergize.com/resources.html">
-    <meta property="og:image" content="https://www.engageandenergize.com/photos/preview.jpg">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engage &amp; Energize | Resources">
+  <meta name="twitter:description"
+    content="Support your hobby journey with guides, tools, and curated content — energizing your body and engaging your mind.">
+  <meta name="twitter:image" content="https://www.engageandenergize.com/assets/images/preview/preview.jpg">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Engage & Energize | Resources">
-    <meta name="twitter:description"
-        content="Support your hobby journey with guides, tools, and curated content — energizing your body and engaging your mind.">
-    <meta name="twitter:image" content="https://www.engageandenergize.com/photos/preview.jpg">
-
-    <link rel="canonical" href="https://www.engageandenergize.com/resources.html">
-    <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://www.engageandenergize.com/resources.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=2.0.0">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2.0.0">
+  <script src="assets/js/main.js?v=2.0.0" defer></script>
 </head>
 
-
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Sticky Header -->
-    <header>
-        <h1>Engage & Energize</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="activities.html">Activities</a>
-            <a href="packages.html">Packages</a>
-            <a href="resources.html" class="active">Resources</a>
-            <a href="contact.html">Contact</a>
-            <a href="about.html">About</a>
+  <!-- Sticky Header with Hamburger Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Engage &amp; Energize Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+          </svg>
+        </span>
+        <span>Engage &amp; Energize</span>
+      </a>
+
+      <div class="header-actions">
+        <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="activities.html" class="nav-link">Activities</a></li>
+            <li><a href="packages.html" class="nav-link">Packages</a></li>
+            <li><a href="resources.html" class="nav-link active" aria-current="page">Resources</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
         </nav>
-    </header>
 
-    <!-- Main Content -->
-    <main class="resources-content">
-        <section class="container">
-            <h2 style="text-align: center;">Explore Resources</h2>
-            <section class="resources-intro">
-                <h3>Resources to Explore and Grow</h3>
-                <p>This page is packed with helpful materials, fresh ideas, and inspiring links. Choose what fits your
-                    journey.</p>
-            </section>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
 
-            <section class="downloadables">
-                <h3>Downloadables</h3>
-                <p>Start strong with guides and templates to support your new interest.</p>
-                <ul class="resource-list">
-                    <li><a href="pdf/yoga_guide.pdf" target="_blank" class="btn-link">Beginner’s Guide to Yoga (PDF)</a>
-                    </li>
-                    <li><a href="pdf/brain.pdf" target="_blank" class="btn-link">Weekly Brain Game Challenge
-                            (Printable)</a>
-                    </li>
-                    <li><a href="pdf/prompts.pdf" target="_blank" class="btn-link">Journaling Prompts (PDF)</a></li>
-                </ul>
-            </section>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-            <section class="interactive-tools">
-                <h3>Interactive Tools</h3>
-                <p>Stay motivated and track your progress with these simple, helpful tools.</p>
-                <ul class="resource-list">
-                    <li><a href="https://www.habitica.com" target="_blank" class="btn-link">Habitica: Gamify Your
-                            Habits</a>
-                    </li>
-                    <li><a href="https://www.ticktick.com" target="_blank" class="btn-link">TickTick: Daily Planner</a>
-                    </li>
-                    <li><a href="https://www.notion.so" target="_blank" class="btn-link">Notion: Create Your Own
-                            Tracker</a>
-                    </li>
-                </ul>
-            </section>
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Explore Resources</h1>
+        <p>Resources to Explore and Grow — This page is packed with helpful materials, fresh ideas, and inspiring links. Choose what fits your journey.</p>
+      </div>
+    </section>
 
-            <section class="video-library">
-                <h3>Watch & Move</h3>
-                <div class="video-grid">
-                    <div class="video-item">
-                        <iframe src="https://www.youtube.com/embed/C2RAjUEAoLI" title="Morning Yoga for Beginners"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <p class="video-desc">Start your day with gentle stretches in this 10-minute beginner yoga
-                            routine.</p>
-                    </div>
-                    <div class="video-item">
-                        <iframe src="https://www.youtube.com/embed/XrmCR5m_Nwo"
-                            title="10 Minute Stretch Workout at Home"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <p class="video-desc">Get energized with a quick full-body fitness workout.</p>
-                    </div>
-                    <div class="video-item">
-                        <iframe src="https://www.youtube.com/embed/DbDoBzGY3vo"
-                            title="Breathing Exercises with Guided Meditation | 5 Minutes | TAKE A DEEP BREATH"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <p class="video-desc">A guided mindfulness session focused on relaxation, breath, and
-                            inner calmness.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="inspiration-reads">
-                <h3>Inspiration & Insights</h3>
-                <p>Feed your curiosity with engaging reads on physical and mental well-being.</p>
-                <ul class="resource-list">
-                    <li><a href="https://www.mindful.org/meditation/mindfulness-getting-started/" target="_blank"
-                            class="btn-link">Getting Started with Mindfulness</a></li>
-                    <li><a href="https://www.outsideonline.com/" target="_blank" class="btn-link">Outdoor Lifestyle Tips
-                            from Outside Magazine</a></li>
-                    <li><a href="https://www.neuroscienceofdance.co/" target="_blank" class="btn-link">The Neuroscience
-                            of
-                            Dance</a></li>
-                </ul>
-            </section>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <div class="social-media">
-            <p>Connect with us:</p>
-            <div class="social-links">
-                <a href="https://www.facebook.com" target="_blank">Facebook</a> |
-                <a href="https://www.twitter.com" target="_blank">Twitter</a> |
-                <a href="https://www.instagram.com" target="_blank">Instagram</a> |
-                <a href="https://www.youtube.com" target="_blank">Youtube</a>
-            </div>
+    <section class="resources-section">
+      <div class="container">
+        <!-- Interactive Category Filter Pills -->
+        <div class="resource-filter-bar" role="toolbar" aria-label="Filter resources by category">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Resources</button>
+          <button type="button" class="filter-pill" data-filter="downloadables" aria-pressed="false">Downloadables (PDF)</button>
+          <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">Interactive Tools</button>
+          <button type="button" class="filter-pill" data-filter="videos" aria-pressed="false">Watch &amp; Move</button>
+          <button type="button" class="filter-pill" data-filter="reads" aria-pressed="false">Inspiration &amp; Insights</button>
         </div>
-        <p>&copy; 2025 Engage & Energize. All rights reserved.</p>
-    </footer>
 
+        <!-- 1. Downloadables -->
+        <section class="resource-category-block" data-category="downloadables" aria-labelledby="cat-downloadables">
+          <div class="resource-category-header">
+            <span class="resource-category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="18" x2="12" y2="12"></line>
+                <polyline points="9 15 12 18 15 15"></polyline>
+              </svg>
+            </span>
+            <div>
+              <h2 id="cat-downloadables">Downloadables</h2>
+              <p>Start strong with guides and templates to support your new interest.</p>
+            </div>
+          </div>
+
+          <div class="resource-cards-grid">
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge">PDF Guide</span>
+                  <span class="resource-meta">329 KB &bull; Printable</span>
+                </div>
+                <h3>Beginner’s Guide to Yoga (PDF)</h3>
+                <p>Step-by-step morning stretches, breathing foundations, and beginner-friendly pose sequences to build daily flexibility.</p>
+              </div>
+              <a href="assets/pdf/yoga_guide.pdf" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Download PDF <span aria-hidden="true">↓</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge">Printable Sheet</span>
+                  <span class="resource-meta">306 KB &bull; Logic &amp; Memory</span>
+                </div>
+                <h3>Weekly Brain Game Challenge (Printable)</h3>
+                <p>Keep your cognitive pathways sharp with a 7-day printable sheet of logic puzzles, pattern matrices, and memory drills.</p>
+              </div>
+              <a href="assets/pdf/brain.pdf" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Download Printable <span aria-hidden="true">↓</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge">PDF Workbook</span>
+                  <span class="resource-meta">195 KB &bull; Creative Writing</span>
+                </div>
+                <h3>Journaling Prompts (PDF)</h3>
+                <p>Unlock mindful self-reflection and creative storytelling with curated prompts designed to reduce stress and boost clarity.</p>
+              </div>
+              <a href="assets/pdf/prompts.pdf" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Download Prompts <span aria-hidden="true">↓</span>
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- 2. Interactive Tools -->
+        <section class="resource-category-block" data-category="tools" aria-labelledby="cat-tools">
+          <div class="resource-category-header">
+            <span class="resource-category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </span>
+            <div>
+              <h2 id="cat-tools">Interactive Tools</h2>
+              <p>Stay motivated and track your progress with these simple, helpful tools.</p>
+            </div>
+          </div>
+
+          <div class="resource-cards-grid">
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge teal">Habit RPG</span>
+                  <span class="resource-meta">Web &amp; Mobile</span>
+                </div>
+                <h3>Habitica: Gamify Your Habits</h3>
+                <p>Turn your daily movement and mindfulness routines into an engaging role-playing game with rewards and community quests.</p>
+              </div>
+              <a href="https://www.habitica.com" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Launch Habitica <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge teal">Time &amp; Focus</span>
+                  <span class="resource-meta">Cross-Platform</span>
+                </div>
+                <h3>TickTick: Daily Planner</h3>
+                <p>Schedule your hobby blocks, track consistency streaks, and use built-in Pomodoro timers to stay focused.</p>
+              </div>
+              <a href="https://www.ticktick.com" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Open TickTick <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge teal">Custom Workspace</span>
+                  <span class="resource-meta">Templates</span>
+                </div>
+                <h3>Notion: Create Your Own Tracker</h3>
+                <p>Design a personalized wellness dashboard, reading log, and trail journal all in one flexible workspace.</p>
+              </div>
+              <a href="https://www.notion.so" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Explore Notion <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. Watch & Move Video Library -->
+        <section class="resource-category-block" data-category="videos" aria-labelledby="cat-videos">
+          <div class="resource-category-header">
+            <span class="resource-category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+              </svg>
+            </span>
+            <div>
+              <h2 id="cat-videos">Watch &amp; Move</h2>
+              <p>Follow along with guided beginner routines for stretching, full-body energy, and mindful breathing.</p>
+            </div>
+          </div>
+
+          <div class="resource-cards-grid">
+            <article class="video-card">
+              <div class="video-frame-wrapper">
+                <iframe src="https://www.youtube.com/embed/C2RAjUEAoLI" title="Morning Yoga for Beginners"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-card-body">
+                <h3>Morning Yoga for Beginners</h3>
+                <p>Start your day with gentle stretches in this 10-minute beginner yoga routine.</p>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-frame-wrapper">
+                <iframe src="https://www.youtube.com/embed/XrmCR5m_Nwo" title="10 Minute Stretch Workout at Home"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-card-body">
+                <h3>10-Minute Home Stretch Workout</h3>
+                <p>Get energized with a quick full-body fitness workout.</p>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-frame-wrapper">
+                <iframe src="https://www.youtube.com/embed/DbDoBzGY3vo"
+                  title="Breathing Exercises with Guided Meditation | 5 Minutes | TAKE A DEEP BREATH"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video-card-body">
+                <h3>5-Minute Guided Breathing</h3>
+                <p>A guided mindfulness session focused on relaxation, breath, and inner calmness.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4. Inspiration & Insights -->
+        <section class="resource-category-block" data-category="reads" aria-labelledby="cat-reads">
+          <div class="resource-category-header">
+            <span class="resource-category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </span>
+            <div>
+              <h2 id="cat-reads">Inspiration &amp; Insights</h2>
+              <p>Feed your curiosity with engaging reads on physical and mental well-being.</p>
+            </div>
+          </div>
+
+          <div class="resource-cards-grid">
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge purple">Mindful.org</span>
+                  <span class="resource-meta">5 Min Read</span>
+                </div>
+                <h3>Getting Started with Mindfulness</h3>
+                <p>Practical, science-backed advice on building a sustainable daily meditation and awareness practice.</p>
+              </div>
+              <a href="https://www.mindful.org/meditation/mindfulness-getting-started/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Read Article <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge purple">Outside Magazine</span>
+                  <span class="resource-meta">Adventure &amp; Gear</span>
+                </div>
+                <h3>Outdoor Lifestyle Tips from Outside Magazine</h3>
+                <p>Trail guides, gear reviews, and training advice to fuel your next hiking, biking, or climbing adventure.</p>
+              </div>
+              <a href="https://www.outsideonline.com/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Read Outside Online <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="resource-card">
+              <div>
+                <div class="resource-card-top">
+                  <span class="resource-type-badge purple">Neuroscience</span>
+                  <span class="resource-meta">Brain &amp; Rhythm</span>
+                </div>
+                <h3>The Neuroscience of Dance</h3>
+                <p>Discover how synchronized movement and musical rhythm stimulate neuroplasticity, memory, and emotional resilience.</p>
+              </div>
+              <a href="https://www.neuroscienceofdance.co/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Explore Research <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Compact, Redesigned Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Engage &amp; Energize</strong>
+        <p class="footer-copy">&copy; 2025 Engage &amp; Energize. All rights reserved.</p>
+      </div>
+
+      <ul class="footer-nav" aria-label="Footer Quick Links">
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="social-links" aria-label="Social Media Links">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02l5.75-3.27-5.75-3.27v6.54z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
