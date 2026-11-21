@@ -1,0 +1,779 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #f9f9f9;
+  padding: 0;
+  margin: 0;
+}
+
+
+h1,
+h2,
+h3 {
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #004d99;
+}
+
+
+section {
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+.button {
+  display: inline-block;
+  background-color: #0077cc;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #005fa3;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+nav {
+  background-color: #004080;
+  padding: 1rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+}
+
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 3rem;
+}
+
+
+
+/* ===== HOME PAGE SPECIFIC STYLES ===== */
+
+/* Sticky Header */
+header {
+  position: sticky;
+  top: 0;
+  background-color: #000;
+  padding: 10px 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #0077ff;
+}
+
+/* Nav inside Header */
+nav {
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #f8f9fa;
+  background-color: #003f88;
+  border-radius: 5px;
+}
+
+/* Hero Section (optional if included on home) */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+              url('photos/home/yoga.jpg') center/cover no-repeat;
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+  min-height: 90vh;
+  padding-top: 2rem;
+  background-position: center center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 3rem 1rem;
+    min-height: 70vh;
+    background-position: center top;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 2rem 1rem;
+    min-height: 60vh;
+    background-position: center top;
+  }
+}
+
+
+
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  margin-top: -2rem;
+  /* Remove any default top margin */
+  padding-top: 1rem;
+  /* Add small padding if needed */
+}
+
+.hero p {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Home Grid Highlights */
+.home-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* Social Media Section */
+.social-media {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 0.5rem 1rem;
+  background-color: #eee;
+  border-radius: 5px;
+  color: #732d91;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+  background-color: #732d91;
+  color: white;
+}
+
+/* Footer Specific to Home */
+footer.home-footer {
+  background-color: #111;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+
+
+
+
+/* Hero Section (for CTA Button) */
+.hero .cta-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  color: #fff;
+  /* Ensure the text is white */
+  background-color: #0056b3;
+  /* Darker blue background for better contrast */
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 10rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero .cta-button:hover {
+  background-color: #003f88;
+  /* Even darker blue for hover */
+  transform: scale(1.05);
+}
+
+
+/* Welcome Message Section */
+.welcome-message {
+
+  padding: 3rem 2rem;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.welcome-message p {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+/* Category Teaser Section */
+.category-teaser {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: #f0f0f0;
+}
+
+.category-teaser h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.category-teaser .categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.category-teaser .category {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.category-teaser .category h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #0077ff;
+}
+
+.category-teaser .category p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Category Teaser Section */
+.category-teaser .category a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #0056b3;
+  /* Darker blue text for better contrast */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.category-teaser .category a:hover {
+  color: #003f88;
+  /* Darker blue for hover */
+}
+
+
+/* Photo Gallery Strip */
+.photo-gallery {
+  text-align: center;
+  padding: 2rem 2rem;
+}
+
+.photo-gallery h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.photo-gallery .gallery {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.photo-gallery .gallery img {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.photo-gallery .gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Quick Access Section */
+.quick-access {
+
+  text-align: center;
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.quick-access .quick-access-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.quick-access .btn-quick {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #003f88;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.quick-access .btn-quick:hover {
+  background-color: #0077ff;
+  transform: scale(1.05);
+}
+
+
+
+/* About Us page-specific styling */
+.about-section {
+  padding: 40px 20px;
+  background-color: #fefefe;
+  line-height: 1.7;
+}
+
+.about-section .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-section h2,
+.about-section h3 {
+  margin-bottom: 15px;
+}
+
+.about-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.about-section li {
+  margin-bottom: 10px;
+}
+
+
+.contact-details {
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #f1f3f6;
+  /* same light background as index */
+  border-radius: 5px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.form-collection {
+  padding: 40px 20px;
+  background-color: #f1f3f6;
+  color: #000;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #f1f3f6;
+  border: 2px solid #003f88;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 63, 136, 0.1);
+}
+
+.form-container h2 {
+  color: #222;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.feedback-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #001f4d;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #003f88;
+  border-radius: 5px;
+  background-color: #ffffff;
+  font-size: 16px;
+}
+
+.feedback-form textarea {
+  resize: vertical;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.form-buttons button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #003f88;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-buttons button:hover {
+  background-color: #0055cc;
+}
+
+/* Header Contrast Fix */
+header h1 {
+  color: #ffffff;
+  
+}
+
+
+.packages-grid {
+  display: grid;
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+
+
+.package-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.package-card:hover {
+  transform: translateY(-4px);
+}
+
+.package-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+  color: #2c3e50;
+}
+
+.package-card p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+
+
+.btn-link {
+  display: inline-block;
+  padding: 0.55rem 1.5rem;
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+  cursor: pointer;
+  /* Makes it look clickable */
+  border: none;
+}
+
+.btn-link:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+}
+
+.btn-link:active {
+  background-color: #004c8c;
+  transform: translateY(0);
+}
+
+
+.resource-list li {
+  margin-bottom: 1em;
+}
+
+
+/* ===== ACTIVITIES PAGE SPECIFIC STYLES ===== */
+
+/* Page Intro Section */
+.page-intro {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+.page-intro h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.page-intro p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Activity Zones */
+.activity-zone {
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.activity-zone h3 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.activity-zone p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Activity Image Grid */
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.activity-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Learn More Dropdown (details/summary) */
+details {
+  margin-top: 1rem;
+  background-color: #e9f1fb;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+summary {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #003f88;
+  margin-bottom: 0.5rem;
+  outline: none;
+}
+
+details ul {
+  margin-top: 0.5rem;
+  padding-left: 1.2rem;
+}
+
+details a {
+  color: #d10808;
+  text-decoration: underline;
+}
+
+details a:hover {
+  color: #005599;
+}
+
+
+figure {
+  text-align: center;
+  margin: 0;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #222;
+  margin-top: 0.5rem;
+}
+
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* --- Small screens (phones) --- */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* --- Medium screens (tablets) --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+}
+
+/* --- Large screens (desktops) --- */
+@media (min-width: 1025px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+
+/* Desktop: 3 columns */
+@media (min-width: 1025px) {
+  .packages-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 600px) and (max-width: 1024px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 599px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+}
